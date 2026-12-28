@@ -131,7 +131,7 @@ What's inside
         ├── set_server_ssh_key.sh            ← laptops: key-based SSH to the server
         ├── installs/
         │   ├── filmscan.sh                  ← filmscan + pinned NegPy (uv)
-        │   ├── npm.sh                       ← global npm updates
+        │   ├── npm.sh                       ← global npm packages (npm, pnpm)
         │   ├── nvm.sh                       ← Node Version Manager (not on Homebrew)
         │   ├── python.sh                    ← latest Python via uv
         │   ├── repos.sh                     ← clone personal repos
