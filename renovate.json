@@ -22,6 +22,12 @@
       "groupName": "immich"
     },
     {
+      "description": "Immich's Postgres can't open data from another major version: upgrade it by hand, with a backup and restore",
+      "matchPackageNames": ["ghcr.io/immich-app/postgres"],
+      "matchUpdateTypes": ["major"],
+      "enabled": false
+    },
+    {
       "description": "Group GitHub Actions updates into a single PR",
       "matchManagers": ["github-actions"],
       "groupName": "github-actions"
