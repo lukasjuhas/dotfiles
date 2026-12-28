@@ -1,4 +1,15 @@
 {
+    "ignorePatterns": [
+        {
+            "pattern": "^#"
+        },
+        {
+            "pattern": "^http://localhost"
+        },
+        {
+            "pattern": "^https://github.com/lukasjuhas/filmscan"
+        }
+    ],
     "httpHeaders": [
         {
             "urls": [
