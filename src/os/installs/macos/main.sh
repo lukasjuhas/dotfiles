@@ -10,7 +10,7 @@ cd "$(dirname "${BASH_SOURCE[0]}")" \
 #   2. Homebrew itself
 #   3. Bash 5 (changes the user's login shell)
 #   4. Brewfile layers for this machine's profile
-#   5. Laptops: nvm + Node, global npm updates, Python via uv
+#   5. Laptops: nvm + Node, global npm packages, Python via uv
 # - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
 ./xcode.sh

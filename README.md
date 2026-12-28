@@ -171,7 +171,7 @@ What's inside
         ├── installs/
         │   ├── filmscan.sh                  ← filmscan + pinned NegPy (uv)
         │   ├── immich.sh                    ← server: Immich in OrbStack
-        │   ├── npm.sh                       ← global npm updates
+        │   ├── npm.sh                       ← global npm packages (npm, pnpm)
         │   ├── nvm.sh                       ← Node Version Manager (not on Homebrew)
         │   ├── python.sh                    ← latest Python via uv
         │   ├── repos.sh                     ← clone personal repos

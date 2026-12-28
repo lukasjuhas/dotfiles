@@ -12,15 +12,6 @@ TAB: menu-complete
 
 # - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
-# Searching files via partial match.
-
-# ↑
-"\e[A":history-search-backward
-# ↓
-"\e[B":history-search-forward
-
-# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-
 # Disable beeping and window flashing.
 
 set bell-style none
@@ -30,6 +21,26 @@ set bell-style none
 # Use the `vi` set of key bindings (default is `emacs`).
 
 set editing-mode vi
+
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+# Searching history via partial match (↑ / ↓).
+# Bound per keymap: bindings made before `editing-mode vi` only land in
+# the emacs keymap, leaving vi mode with plain previous/next-history.
+
+set keymap vi-insert
+"\e[A": history-search-backward
+"\e[B": history-search-forward
+"\eOA": history-search-backward
+"\eOB": history-search-forward
+
+set keymap vi-command
+"\e[A": history-search-backward
+"\e[B": history-search-forward
+"\eOA": history-search-backward
+"\eOB": history-search-forward
+
+set keymap vi-insert
 
 # - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
