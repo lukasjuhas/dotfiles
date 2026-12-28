@@ -7,6 +7,9 @@
             "pattern": "^http://localhost"
         },
         {
+            "pattern": "^http://erebor"
+        },
+        {
             "pattern": "^https://github.com/lukasjuhas/filmscan"
         }
     ],
