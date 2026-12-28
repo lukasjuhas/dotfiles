@@ -13,6 +13,8 @@ brew "shellcheck"
 # Security & signing
 # - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
+brew "git-crypt"
+brew "gitleaks"
 brew "gnupg"
 brew "pinentry-mac"
 
