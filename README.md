@@ -123,8 +123,9 @@ first-run screen on a rebuilt server).
 
 Server settings (no map, no version check, a nightly library scan,
 date folders for uploads, daily database backups) come from
-[`immich-config.json`][immich config], so Administration → Settings is
-read-only: change the file, then `just immich`.
+[`immich-config.json`][immich config]. Administration → Settings locks
+those: change the file, then `just immich`. Anything the file doesn't set
+can be changed there, and is kept in the database, not in this repo.
 
 Once, after the first setup:
 

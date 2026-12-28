@@ -21,7 +21,7 @@ services:
       # The film scan archive (filmscan's archive_dir), as an External Library at /mnt/scans.
       - /Volumes/d2/Photos/Lightroom/SCANS:/mnt/scans:ro
       # Server settings from this repo (immich-config.json, copied into ~/immich by immich.sh).
-      # With it, the web UI's Administration → Settings are read-only.
+      # The web UI's Administration → Settings locks what the config file sets, the rest can be changed there.
       - ./immich-config.json:/config/immich-config.json:ro
     env_file:
       - .env
