@@ -62,10 +62,21 @@ main() {
         REPOS+=("filmscan|lukasjuhas/filmscan")
     fi
 
+    # Private half of this repo: agent skills, rules and settings. Laptops only.
+    if is_laptop_profile "$profile"; then
+        REPOS+=("dotfiles-private|lukasjuhas/dotfiles-private")
+    fi
+
     local repo
     for repo in "${REPOS[@]}"; do
         clone_repo "$repo"
     done
+
+    local private_setup="$PROJECTS_DIR/dotfiles-private/setup.sh"
+    if is_laptop_profile "$profile" && [ -x "$private_setup" ]; then
+        "$private_setup" \
+            || print_warning "dotfiles-private is not finished — fix the points above, then run $private_setup"
+    fi
 
 }
 

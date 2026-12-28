@@ -67,6 +67,8 @@ The setup process will:
 * Laptops: install Node (nvm) and the latest Python (uv), and set up
   key-based SSH to the home server ([`set_server_ssh_key.sh`][server key]).
   Keys are generated on the machine and never stored in this repo.
+* Laptops: clone `dotfiles-private` and run its setup, which restores
+  agent skills, rules and settings (see [Private half](#private-half)).
 * Personal laptop + server: clone and install [filmscan] and the NegPy
   version it pins.
 * Every machine: Do Not Disturb on, and back on at every login, via a
@@ -185,6 +187,18 @@ What's inside
             ├── personal.sh                  ← mount d2 at login
             └── server.sh                    ← 24/7 power, SSH, keys only, d2 share
 ```
+
+Private half
+------------
+
+Whatever should not be public lives in a second, private repo,
+`dotfiles-private`: Claude Code skills, rules, settings and memory. On
+a work laptop an hourly job keeps it up to date.
+
+`just setup` clones it and runs its `setup.sh`. A new work laptop also
+needs the encryption key, once: download it from 1Password and run
+`~/projects/dotfiles-private/setup.sh --key <file>`. After that,
+`setup.sh --check` shows what is missing or not backed up.
 
 Customize
 ---------
