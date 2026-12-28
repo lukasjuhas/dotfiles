@@ -1,7 +1,7 @@
 [Lukas's][repo] dotfiles
 ========================
 
-[![CI status for macOS][ci badge macos]][ci link macos]
+[![Lint status][ci badge lint]][ci link lint]
 
 Personal macOS dotfiles. Bash-first, plugin-light, designed for a fast
 one-shot setup on a fresh machine. For machine-specific overrides see
@@ -373,8 +373,8 @@ Inspired by and based on [@alrra/dotfiles][alrra]. Thanks!
 [server prefs]: src/os/preferences/macos/server.sh
 [shortcuts]: src/shortcuts
 [uv]: https://docs.astral.sh/uv/
-[ci badge macos]: https://github.com/lukasjuhas/dotfiles/workflows/macOS/badge.svg
-[ci link macos]: https://github.com/lukasjuhas/dotfiles/actions?query=workflow%3AmacOS
+[ci badge lint]: https://github.com/lukasjuhas/dotfiles/actions/workflows/lint.yml/badge.svg?branch=main
+[ci link lint]: https://github.com/lukasjuhas/dotfiles/actions/workflows/lint.yml
 [direnv]: https://direnv.net/
 [Git]: src/git
 [just]: https://github.com/casey/just

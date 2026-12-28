@@ -2,7 +2,7 @@
 #
 # https://docs.github.com/en/actions
 
-name: macOS
+name: Lint
 
 on:
   push:
@@ -15,13 +15,10 @@ permissions:
 jobs:
   lint:
     name: Lint
-    runs-on: macos-latest
+    runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
-
-      - name: Install dependencies
-        run: brew install shellcheck
 
       - name: Lint shell files
         run: ./scripts/lint/shell.sh
